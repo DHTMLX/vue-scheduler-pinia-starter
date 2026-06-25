@@ -1,0 +1,89 @@
+body {
+  color: var(--dhxscheduler-text-header-color);
+  font-size: var(--dhxscheduler-font-size);
+  background-color: var(--dhxscheduler-background);
+  margin: 0;
+  padding: 0;
+}
+
+.demo-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.demo-toolbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  padding: 0.5rem 1rem;
+  background-color: var(--dhxscheduler-background-aside);
+}
+
+.demo-toolbar button {
+  border: 1px solid var(--dhxscheduler-border);
+  border-radius: 2px;
+  background: #fff;
+  padding: 4px 12px;
+  margin: 0 5px;
+  color: var(--dhxscheduler-text-title-color);
+  line-height: 20px;
+}
+
+.demo-toolbar button:hover {
+  border: 1px solid #b3b3b3;
+  color: #c6daff;
+  cursor: pointer;
+}
+
+.demo-toolbar button:active {
+  background: #f7f7f7;
+}
+
+.demo-toolbar button:disabled {
+  color: #c6daff;
+  cursor: not-allowed;
+}
+
+.demo-toolbar label {
+  padding: 0 6px;
+  color: rgba(0, 0, 0, 0.54);
+  font: 14px Roboto;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+}
+
+.timeline-toolbar button {
+  min-height: 36px;
+  border: 1px solid #1976d2;
+  border-radius: 4px;
+  background: #1976d2;
+  color: #fff;
+  padding: 6px 16px;
+  font-weight: 500;
+}
+
+.timeline-toolbar button:hover {
+  background: #1565c0;
+  border-color: #1565c0;
+}
+
+.timeline-toolbar {
+  justify-content: flex-start;
+  padding: 8px;
+}
+
+.timeline-toolbar button.active {
+  background: #0d47a1;
+  border-color: #0d47a1;
+}
+
+.toolbar-spacer {
+  flex: 1;
+}
+
+.toolbar-date {
+  font-weight: 500;
+  white-space: nowrap;
+}
